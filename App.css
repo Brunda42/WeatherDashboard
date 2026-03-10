@@ -1,0 +1,49 @@
+/* Ensure the body takes full height */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Arial', sans-serif; }
+
+/* The container centers the card */
+.container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center; /* Horizontally centered */
+  align-items: center;     /* Vertically centered */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers items inside the card */
+  text-align: center;
+}
+
+input {
+  padding: 12px;
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 12px 20px;
+  margin-top: 10px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover { background: #5563d6; }
+
+.weather-info { margin-top: 20px; width: 100%; }
+.error { color: red; margin-top: 10px; }
